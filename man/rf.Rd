@@ -2,9 +2,9 @@
 % Please edit documentation in R/rf.R
 \name{rf}
 \alias{rf}
-\title{欢迎}
+\title{Wang Wang Wang}
 \usage{
-rf()
+rf(seed = NULL)
 }
 \description{
 Wang Wang Wang
